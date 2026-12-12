@@ -6,19 +6,19 @@
   "rewrites": [
     {
       "source": "/menu",
-      "destination": "/menu.html"
+      "destination": "/Html/menu.html"
     },
     {
       "source": "/about",
-      "destination": "/about.html"
+      "destination": "/Html/about.html"
     },
     {
       "source": "/contact",
-      "destination": "/contact.html"
+      "destination": "/Html/contact.html"
     },
     {
       "source": "/reservation",
-      "destination": "/reservation.html"
+      "destination": "/Html/reservation.html"
     }
   ]
 }
