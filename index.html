@@ -1,0 +1,390 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <link rel="icon" type="image/png" href="../Image/logo.png">
+
+    <title>The Golden Grill | Premium Steakhouse</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Kaushan+Script&family=PT+Serif:wght@400;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/cards.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+</head>
+
+<body>
+
+
+<header class="header">
+    <nav class="navbar" aria-label="Main navigation">
+
+        <a href="/" class="logo" aria-label="The Golden Grill home">
+            <img class="brand-mark" src="/Image/logo.png" alt="">
+            <img class="brand-subtitle" src="/Image/subtitle.png" alt="The Golden Grill">
+        </a>
+
+        <button class="menu-toggle" id="menuToggle" type="button"
+            aria-label="Open navigation" aria-expanded="false"
+            aria-controls="navLinks">
+            <i class="fas fa-bars"></i>
+        </button>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="/">Home</a></li>
+            <li><a href="/menu">Menu</a></li>
+            <li><a href="/about">About</a></li>
+            <li><a href="/contact">Contact</a></li>
+            <li><a href="/reservation">Reservation</a></li>
+        </ul>
+
+        <a href="/reservation" class="nav-button">
+            Reserve a Table <i class="fas fa-arrow-right"></i>
+        </a>
+
+    </nav>
+</header>
+
+
+
+<!-- HERO SECTION -->
+
+<section class="hero" id="home">
+
+    <!-- YOUR OWN HERO IMAGE -->
+    <div class="hero-background">
+        <img
+            src="../Image/Hero.jpg"
+            alt="Premium steakhouse dining experience">
+    </div>
+
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content">
+
+        <span class="eyebrow">
+            <span></span>
+            A MODERN STEAKHOUSE EXPERIENCE
+        </span>
+
+        <h1>
+            Exceptional Steak<br>
+            <span class="script-text">For Every Occasion.</span>
+        </h1>
+
+        <p>
+            Discover the art of premium cuts, perfectly grilled
+            over open flames. Exceptional flavors, elegant
+            surroundings and unforgettable moments.
+        </p>
+
+        <div class="hero-buttons">
+
+            <a href="menu.html" class="btn btn-gold">
+                View Our Menu
+                <i class="fas fa-arrow-right"></i>
+            </a>
+
+            <a href="about.html" class="btn btn-video">
+                <i class="fas fa-play"></i>
+                Discover Our Story
+            </a>
+
+        </div>
+
+        <div class="hero-features">
+
+            <div class="feature">
+                <i class="fas fa-leaf"></i>
+                <div>
+                    <strong>Fresh Ingredients</strong>
+                    <small>Locally Sourced</small>
+                </div>
+            </div>
+
+            <div class="feature">
+                <i class="fas fa-fire"></i>
+                <div>
+                    <strong>Authentic Flavors</strong>
+                    <small>Crafted with Care</small>
+                </div>
+            </div>
+
+            <div class="feature">
+                <i class="fas fa-gem"></i>
+                <div>
+                    <strong>Premium Dining</strong>
+                    <small>Unforgettable Experience</small>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="hero-scroll">
+        <span>SCROLL TO EXPLORE</span>
+        <i class="fas fa-arrow-down"></i>
+    </div>
+
+</section>
+
+
+<!-- FOOD CATEGORIES -->
+
+<section class="categories" id="categories">
+
+    <a href="menu.html#main-course" class="category-card">
+        <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=500&q=85" alt="Steak main course">
+        <div class="category-overlay">
+            <h3>Main Course</h3>
+            <span class="category-arrow"><i class="fas fa-arrow-right"></i></span>
+        </div>
+    </a>
+
+    <a href="menu.html#appetizers" class="category-card">
+        <img src="https://images.unsplash.com/photo-1541014741259-de529411b96a?auto=format&fit=crop&w=500&q=85" alt="Appetizers">
+        <div class="category-overlay">
+            <h3>Appetizers</h3>
+            <span class="category-arrow"><i class="fas fa-arrow-right"></i></span>
+        </div>
+    </a>
+
+    <a href="menu.html#chefs-specials" class="category-card">
+        <img src="https://images.unsplash.com/photo-1558030006-450675393462?auto=format&fit=crop&w=500&q=85" alt="Chef special steak">
+        <div class="category-overlay">
+            <h3>Chef's Specials</h3>
+            <span class="category-arrow"><i class="fas fa-arrow-right"></i></span>
+        </div>
+    </a>
+
+    <a href="menu.html#desserts" class="category-card">
+        <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=500&q=85" alt="Dessert">
+        <div class="category-overlay">
+            <h3>Desserts</h3>
+            <span class="category-arrow"><i class="fas fa-arrow-right"></i></span>
+        </div>
+    </a>
+
+    <a href="menu.html#beverages" class="category-card">
+        <img src="../Image/Strawberry%20Mojito.jpg" alt="Beverages">
+        <div class="category-overlay">
+            <h3>Beverages</h3>
+            <span class="category-arrow"><i class="fas fa-arrow-right"></i></span>
+        </div>
+    </a>
+
+</section>
+
+
+<!-- ABOUT SECTION -->
+
+<section class="about" id="about">
+
+    <div class="about-image">
+        <img
+            src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1100&q=90"
+            alt="Elegant steakhouse interior">
+
+        <div class="image-caption">
+            <span>THE ART OF FINE DINING</span>
+        </div>
+    </div>
+
+    <div class="about-content">
+
+        <span class="section-tag">ABOUT THE GOLDEN GRILL</span>
+
+        <h2>
+            More Than a Meal,<br>
+            <span class="script-text">A Memorable Experience.</span>
+        </h2>
+
+        <p>
+            At The Golden Grill, we believe great food brings people
+            together. Our passion is to create exceptional dishes
+            using the finest ingredients, served in a warm and
+            elegant setting.
+        </p>
+
+        <p>
+            Every cut is carefully selected, every flame is
+            mastered, and every plate is prepared with passion.
+        </p>
+
+        <div class="about-bottom">
+
+            <a href="about.html" class="btn btn-gold">
+                Our Story <i class="fas fa-arrow-right"></i>
+            </a>
+
+            <div class="about-stats">
+
+                <div>
+                    <strong>10+</strong>
+                    <span>Years of Excellence</span>
+                </div>
+
+                <div>
+                    <strong>50K+</strong>
+                    <span>Happy Guests</span>
+                </div>
+
+                <div>
+                    <strong>4.9★</strong>
+                    <span>Average Rating</span>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- POPULAR DISHES -->
+
+<section class="popular" id="menu">
+
+    <div class="section-heading">
+
+        <div>
+            <span class="section-tag">A SELECTION OF OUR FINEST</span>
+            <h2>Our Popular <span class="script-text">Dishes.</span></h2>
+        </div>
+
+        <a href="menu.html" class="view-menu">
+            View Full Menu <i class="fas fa-arrow-right"></i>
+        </a>
+
+    </div>
+
+
+    <div class="food-grid" id="dishGrid">
+
+        <article class="food-card">
+            <img class="food-media" src="https://images.unsplash.com/photo-1600891964092-4316c288032e?auto=format&fit=crop&w=700&q=85" alt="Signature ribeye steak" loading="lazy" decoding="async">
+            <div class="food-glass">
+                <div class="food-head">
+                    <h3>Signature Ribeye</h3>
+                    <span class="food-price">BDT 2,499</span>
+                </div>
+                <p>Juicy ribeye, garlic butter, fresh herbs and roasted vegetables.</p>
+            </div>
+        </article>
+
+
+        <article class="food-card">
+            <img class="food-media" src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=700&q=85" alt="Grilled steak" loading="lazy" decoding="async">
+            <div class="food-glass">
+                <div class="food-head">
+                    <h3>Flame Grilled Steak</h3>
+                    <span class="food-price">BDT 2,299</span>
+                </div>
+                <p>Premium beef, signature seasoning and our special sauce.</p>
+            </div>
+        </article>
+
+
+        <article class="food-card">
+            <img class="food-media" src="https://images.unsplash.com/photo-1558030006-450675393462?auto=format&fit=crop&w=700&q=85" alt="Premium steak platter" loading="lazy" decoding="async">
+            <div class="food-glass">
+                <div class="food-head">
+                    <h3>Royal Steak Platter</h3>
+                    <span class="food-price">BDT 3,499</span>
+                </div>
+                <p>Premium cuts, roasted vegetables and signature seasoning.</p>
+            </div>
+        </article>
+
+
+        <article class="food-card">
+            <img class="food-media" src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=700&q=85" alt="Classic burger" loading="lazy" decoding="async">
+            <div class="food-glass">
+                <div class="food-head">
+                    <h3>Classic Flame Burger</h3>
+                    <span class="food-price">BDT 899</span>
+                </div>
+                <p>Angus beef, cheddar, fresh greens and special sauce.</p>
+            </div>
+        </article>
+    </div>
+
+</section>
+
+
+<!-- RESERVATION BANNER -->
+
+<section class="reservation" id="reservation">
+
+    <div class="reservation-image">
+        <img
+            src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1000&q=85"
+            alt="Elegant restaurant dining area">
+    </div>
+
+    <div class="reservation-middle">
+
+        <span class="section-tag">RESERVE YOUR TABLE</span>
+
+        <h2>
+            Dine. Celebrate.<br>
+            <span class="script-text">Make Memories.</span>
+        </h2>
+
+    </div>
+
+    <div class="reservation-action">
+
+        <p>
+            Book your table today and enjoy
+            an unforgettable dining experience.
+        </p>
+
+        <a href="reservation.html" class="btn btn-gold">
+            Make a Reservation
+            <i class="fas fa-arrow-right"></i>
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer class="footer">
+    <div class="footer-grid">
+        <div class="footer-brand">
+            <a href="index.html" class="logo" aria-label="The Golden Grill home">
+                <img class="brand-mark" src="../Image/logo.png" alt="">
+                <img class="brand-subtitle" src="../Image/subtitle.png" alt="The Golden Grill">
+            </a>
+            <p>Exceptional steaks. Authentic flavors. Unforgettable dining experiences.</p>
+            <div class="social-links">
+                <a href="https://www.facebook.com" target="_blank" rel="noopener" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                <a href="https://www.instagram.com" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="https://www.youtube.com" target="_blank" rel="noopener" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+            </div>
+        </div>
+        <div class="footer-column"><h3>Explore</h3><a href="index.html">Home</a><a href="menu.html">Our Menu</a><a href="about.html">About Us</a><a href="reservation.html">Reservation</a><a href="contact.html">Contact</a></div>
+        <div class="footer-column"><h3>Opening Hours</h3><p>Monday - Thursday</p><span>12:00 PM - 10:00 PM</span><p>Friday - Sunday</p><span>12:00 PM - 11:00 PM</span></div>
+        <div class="footer-column"><h3>Contact Us</h3><p><i class="fas fa-location-dot"></i> Mirpur 12, Dhaka, Bangladesh</p><a href="tel:+8801000000000"><i class="fas fa-phone"></i> +880 1000-000000</a><a href="mailto:hello@thegoldengrill.com"><i class="fas fa-envelope"></i> hello@thegoldengrill.com</a></div>
+    </div>
+    <div class="footer-bottom"><p>&copy; 2026 The Golden Grill. All Rights Reserved.</p><span>Good Food. Good Mood.</span></div>
+</footer>
+
+
+<script src="../Js/script.js"></script>
+
+</body>
+</html>

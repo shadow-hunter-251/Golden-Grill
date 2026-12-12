@@ -1,0 +1,810 @@
+/* ==========================================
+   THE GOLDEN GRILL - ABOUT PAGE
+   LUXURY STEAKHOUSE DESIGN
+========================================== */
+
+.about-page {
+
+    --about-bg: #0B0907;
+    --about-card: #17120D;
+
+    --about-gold: #C58A3A;
+    --about-gold-light: #E6B96F;
+    --about-ivory: #F3DFC0;
+    --about-muted: #A99A83;
+
+    background: var(--about-bg);
+    color: var(--about-ivory);
+
+    font-family: 'Manrope', sans-serif;
+    font-size: 14px;
+
+    overflow-x: hidden;
+}
+
+.about-page * {
+    box-sizing: border-box;
+}
+
+.about-page a {
+    text-decoration: none;
+}
+
+.about-page img {
+    max-width: 100%;
+}
+
+.about-page h1,
+.about-page h2,
+.about-page h3,
+.about-page h4,
+.about-page p {
+    margin-top: 0;
+}
+
+.about-page section {
+    width: 100%;
+}
+
+/* ==========================================
+   COMMON EYEBROW
+========================================== */
+
+.about-eyebrow {
+
+    display: inline-block;
+
+    color: var(--about-gold-light);
+
+    font-size: 13px;
+    font-weight: 600;
+
+    letter-spacing: 3px;
+    line-height: 1.8;
+}
+
+.about-script {
+
+    font-family: 'Kaushan Script', cursive;
+    font-weight: 400;
+
+    color: var(--about-gold-light);
+}
+
+/* ==========================================
+   ABOUT HERO
+========================================== */
+
+.about-hero {
+
+    min-height: 390px;
+
+    padding: 65px 20px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+
+    background:
+
+        linear-gradient(
+            rgba(11,9,7,.88),
+            rgba(11,9,7,.91)
+        ),
+
+        url("https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1800&q=85");
+
+    background-position: center;
+    background-size: cover;
+}
+
+.about-hero-content {
+
+    max-width: 820px;
+    margin: auto;
+}
+
+.about-hero .about-eyebrow {
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+
+.about-hero .about-eyebrow span {
+
+    width: 38px;
+    height: 1px;
+
+    background: var(--about-gold);
+}
+
+.about-hero h1 {
+
+    font-family: 'PT Serif', serif;
+
+    color: var(--about-ivory);
+
+    font-size: clamp(48px, 6vw, 76px);
+    line-height: 1.2;
+
+    margin: 17px 0;
+}
+
+.about-hero-subtitle {
+
+    font-family: 'PT Serif', serif;
+
+    font-size: 23px;
+    color: var(--about-ivory);
+
+    margin-bottom: 12px;
+}
+
+.about-hero-subtitle span {
+
+    color: var(--about-gold-light);
+}
+
+.about-hero-description {
+
+    max-width: 650px;
+
+    margin: 0 auto;
+
+    color: var(--about-muted);
+
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+.about-decoration {
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 18px;
+
+    margin-top: 24px;
+
+    color: var(--about-gold);
+}
+
+.about-decoration span {
+
+    width: 65px;
+    height: 1px;
+
+    background: var(--about-gold);
+}
+
+/* ==========================================
+   SECTION HEADING
+========================================== */
+
+.about-section-heading {
+
+    max-width: 720px;
+
+    margin: 0 auto 38px;
+
+    text-align: center;
+}
+
+.about-section-heading h2 {
+
+    font-family: 'PT Serif', serif;
+
+    color: var(--about-ivory);
+
+    font-size: clamp(32px, 4vw, 45px);
+
+    margin: 8px 0 12px;
+}
+
+.about-section-heading p {
+
+    color: var(--about-muted);
+
+    font-size: 14px;
+    line-height: 1.8;
+
+    margin-bottom: 0;
+}
+
+/* ==========================================
+   WHAT WE DO
+========================================== */
+
+.what-we-do {
+
+    max-width: 1500px;
+
+    margin: auto;
+
+    padding: 75px 4% 85px;
+}
+
+.experience-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+
+    gap: 20px;
+}
+
+.experience-card {
+
+    position: relative;
+
+    height: 320px;
+
+    overflow: hidden;
+
+    background: var(--about-card);
+
+    border-radius: 8px;
+
+    transition: transform .4s ease;
+}
+
+.experience-card img {
+
+    width: 100%;
+    height: 100%;
+
+    display: block;
+
+    object-fit: cover;
+
+    transition: transform .7s ease;
+}
+
+.experience-card:hover img {
+
+    transform: scale(1.08);
+}
+
+.experience-card:hover {
+
+    transform: translateY(-5px);
+}
+
+.experience-card::after {
+
+    content: "";
+
+    position: absolute;
+    inset: 0;
+
+    background: linear-gradient(
+        to top,
+        rgba(8,6,4,.96) 0%,
+        rgba(8,6,4,.65) 35%,
+        rgba(8,6,4,.05) 100%
+    );
+}
+
+.experience-overlay {
+
+    position: absolute;
+
+    z-index: 2;
+
+    left: 19px;
+    right: 15px;
+    bottom: 20px;
+}
+
+.experience-number {
+
+    display: block;
+
+    color: var(--about-gold-light);
+
+    font-family: 'PT Serif', serif;
+
+    font-size: 15px;
+    letter-spacing: 2px;
+
+    margin-bottom: 8px;
+}
+
+.experience-overlay h3 {
+
+    font-family: 'PT Serif', serif;
+
+    color: var(--about-ivory);
+
+    font-size: 18px;
+    line-height: 1.4;
+
+    margin-bottom: 7px;
+}
+
+.experience-overlay p {
+
+    color: #C5B59F;
+
+    font-size: 13px;
+    line-height: 1.7;
+
+    margin-bottom: 0;
+}
+
+/* ==========================================
+   MEET OUR CHEF
+========================================== */
+
+.chef-section {
+
+    max-width: 1500px;
+
+    margin: auto;
+
+    padding: 55px 6% 85px;
+}
+
+.chef-main-heading {
+
+    margin-bottom: 65px;
+}
+
+.chef-row {
+
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    align-items: center;
+
+    gap: 85px;
+
+    margin-bottom: 100px;
+}
+
+.chef-row:last-child {
+
+    margin-bottom: 0;
+}
+
+.chef-row-reverse .chef-image-wrapper {
+
+    order: 2;
+}
+
+.chef-row-reverse .chef-content {
+
+    order: 1;
+}
+
+/* CHEF IMAGE */
+
+.chef-image-wrapper {
+
+    position: relative;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.chef-image {
+
+    width: min(100%, 420px);
+    aspect-ratio: 1 / 1;
+
+    border-radius: 50%;
+
+    overflow: hidden;
+
+    position: relative;
+    z-index: 2;
+
+    background: var(--about-card);
+
+    box-shadow:
+        0 15px 45px rgba(0,0,0,.4);
+}
+
+.chef-image img {
+
+    width: 100%;
+    height: 100%;
+
+    display: block;
+
+    object-fit: cover;
+
+    transition: transform .7s ease;
+}
+
+.chef-image:hover img {
+
+    transform: scale(1.06);
+}
+
+.chef-image-decoration {
+
+    position: absolute;
+
+    width: min(100%, 440px);
+    aspect-ratio: 1 / 1;
+
+    border: 1px solid rgba(197,138,58,.45);
+
+    border-radius: 50%;
+
+    transform: translate(15px, 12px);
+}
+
+/* CHEF CONTENT */
+
+.chef-content {
+
+    max-width: 520px;
+}
+
+.chef-content h3 {
+
+    font-family: 'PT Serif', serif;
+
+    font-size: clamp(28px, 3vw, 39px);
+
+    line-height: 1.35;
+
+    color: var(--about-ivory);
+
+    margin: 12px 0 22px;
+}
+
+.chef-content h4 {
+
+    font-family: 'PT Serif', serif;
+
+    font-size: 23px;
+
+    color: var(--about-gold-light);
+
+    margin-bottom: 5px;
+}
+
+.chef-role {
+
+    font-size: 13px;
+
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+
+    color: var(--about-muted);
+
+    margin-bottom: 20px;
+}
+
+.chef-description {
+
+    color: var(--about-muted);
+
+    font-size: 14px;
+
+    line-height: 1.95;
+
+    margin-bottom: 20px;
+}
+
+.chef-signature {
+
+    display: inline-block;
+
+    padding-top: 12px;
+
+    border-top: 1px solid rgba(197,138,58,.35);
+
+    font-family: 'Kaushan Script', cursive;
+
+    font-size: 19px;
+
+    color: var(--about-gold-light);
+}
+
+/* ==========================================
+   PHILOSOPHY SECTION
+========================================== */
+
+.about-philosophy {
+
+    min-height: 310px;
+
+    padding: 60px 20px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+
+    background:
+
+        linear-gradient(
+            rgba(10,8,6,.87),
+            rgba(10,8,6,.92)
+        ),
+
+        url("https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1800&q=85");
+
+    background-size: cover;
+    background-position: center;
+}
+
+.philosophy-content {
+
+    max-width: 700px;
+}
+
+.philosophy-content h2 {
+
+    font-family: 'PT Serif', serif;
+
+    color: var(--about-ivory);
+
+    font-size: clamp(34px, 4vw, 46px);
+
+    margin: 12px 0;
+}
+
+.philosophy-content p {
+
+    color: var(--about-muted);
+
+    font-size: 14px;
+
+    line-height: 1.8;
+
+    margin-bottom: 24px;
+}
+
+.philosophy-button {
+
+    display: inline-flex;
+
+    justify-content: center;
+    align-items: center;
+
+    gap: 12px;
+
+    padding: 13px 24px;
+
+    border-radius: 40px;
+
+    background: linear-gradient(
+        120deg,
+        #B77B32,
+        #E6B96F
+    );
+
+    color: #1A1007;
+
+    font-size: 14px;
+    font-weight: 700;
+
+    transition: .3s ease;
+}
+
+.philosophy-button:hover {
+
+    transform: translateY(-3px);
+
+    box-shadow:
+        0 8px 25px rgba(197,138,58,.2);
+}
+
+/* ==========================================
+   SCROLL REVEAL
+========================================== */
+
+.about-reveal {
+
+    opacity: 0;
+
+    transform: translateY(25px);
+
+    transition:
+        opacity .7s ease,
+        transform .7s ease;
+}
+
+.about-reveal.visible {
+
+    opacity: 1;
+
+    transform: translateY(0);
+}
+
+/* ==========================================
+   TABLET RESPONSIVE
+========================================== */
+
+@media(max-width: 1050px) {
+.experience-grid {
+
+        grid-template-columns: repeat(2, 1fr);
+
+    }
+
+.experience-card {
+        height: 340px;
+    }
+
+.chef-row {
+        gap: 45px;
+    }
+}
+
+/* ==========================================
+   MOBILE NAVIGATION
+========================================== */
+
+@media(max-width: 768px) {
+/* HERO */
+
+    .about-hero {
+
+        min-height: 340px;
+
+        padding: 50px 20px;
+
+    }
+
+/* EXPERIENCE */
+
+    .what-we-do {
+
+        padding: 55px 5% 65px;
+
+    }
+
+.experience-grid {
+
+        grid-template-columns: repeat(2, minmax(0,1fr));
+
+        gap: 14px;
+
+    }
+
+.experience-card {
+
+        height: 300px;
+
+    }
+
+/* CHEF */
+
+    .chef-section {
+
+        padding: 45px 6% 65px;
+
+    }
+
+.chef-main-heading {
+
+        margin-bottom: 45px;
+
+    }
+
+.chef-row {
+
+        grid-template-columns: 1fr;
+
+        gap: 35px;
+
+        margin-bottom: 75px;
+
+    }
+
+.chef-row-reverse .chef-image-wrapper,
+.chef-row-reverse .chef-content {
+
+        order: initial;
+
+    }
+
+.chef-image {
+
+        width: min(80%, 350px);
+
+    }
+
+.chef-image-decoration {
+
+        width: min(80%, 365px);
+
+    }
+
+.chef-content {
+
+        max-width: 100%;
+        text-align: center;
+
+        margin: auto;
+
+    }
+
+/* PHILOSOPHY */
+
+    .about-philosophy {
+        min-height: 290px;
+    }
+}
+
+/* ==========================================
+   SMALL MOBILE
+========================================== */
+
+@media(max-width: 480px) {
+.about-hero {
+        min-height: 310px;
+    }
+
+.about-hero h1 {
+        font-size: 45px;
+    }
+
+.about-hero-subtitle {
+        font-size: 19px;
+    }
+
+.about-hero-description {
+        font-size: 13px;
+    }
+
+.about-section-heading h2 {
+        font-size: 32px;
+    }
+
+.about-section-heading p {
+        font-size: 13px;
+    }
+
+.experience-grid {
+        grid-template-columns: 1fr;
+        gap: 17px;
+    }
+
+.experience-card {
+        height: 310px;
+    }
+
+.chef-content h3 {
+        font-size: 29px;
+    }
+
+.chef-content h4 {
+        font-size: 21px;
+    }
+
+.chef-description {
+        font-size: 13px;
+    }
+}
+
+/* ==========================================
+   ACCESSIBILITY
+========================================== */
+
+@media(prefers-reduced-motion: reduce) {
+.about-page *,
+.about-page *::before,
+.about-page *::after {
+
+        scroll-behavior: auto !important;
+
+        transition-duration: .01ms !important;
+
+        animation-duration: .01ms !important;
+
+    }
+}

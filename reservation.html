@@ -1,0 +1,554 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <link rel="icon" type="image/png" href="/Image/logo.png">
+
+    <title>Reservations | The Golden Grill</title>
+
+    <!-- GOOGLE FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Kaushan+Script&family=PT+Serif:wght@400;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- FONT AWESOME -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- YOUR MAIN CSS -->
+    <link rel="stylesheet" href="/css/style.css">
+
+    <!-- RESERVATION CSS -->
+    <link rel="stylesheet" href="/css/reservation.css">
+    <link rel="stylesheet" href="/css/responsive.css">
+</head>
+
+<body class="reservation-page">
+
+<header class="header">
+    <nav class="navbar" aria-label="Main navigation">
+        <a href="/" class="logo" aria-label="The Golden Grill home">
+            <img class="brand-mark" src="/Image/logo.png" alt="">
+            <img class="brand-subtitle" src="/Image/subtitle.png" alt="The Golden Grill">
+        </a>
+
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="navLinks">
+            <i class="fas fa-bars"></i>
+        </button>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="/">Home</a></li>
+            <li><a href="/menu">Menu</a></li>
+            <li><a href="/about">About</a></li>
+            <li><a href="/reservation" class="active">Reservation</a></li>
+            <li><a href="/contact">Contact</a></li>
+        </ul>
+
+        <a href="/reservation" class="nav-button">
+            Reserve a Table <i class="fas fa-arrow-right"></i>
+        </a>
+    </nav>
+</header>
+
+<main>
+
+<!-- HERO SECTION -->
+
+<section class="reservation-hero">
+    <div class="reservation-hero-content">
+
+        <span class="reservation-eyebrow">
+            A DINING EXPERIENCE TO REMEMBER
+        </span>
+
+        <h1>
+            Reserve <span class="script-gold">your table</span>
+        </h1>
+
+        <p>
+            Your perfect dining experience is just a reservation away.
+        </p>
+
+        <a href="#booking" class="gold-button">
+            Book Your Table
+            <i class="fas fa-arrow-right"></i>
+        </a>
+
+    </div>
+</section>
+
+<!-- BOOKING FEATURES -->
+
+<section class="booking-features">
+
+    <div class="booking-feature">
+        <div class="feature-icon">
+            <i class="far fa-calendar-check"></i>
+        </div>
+        <div>
+            <h3>Easy Booking</h3>
+            <p>Simple & Fast Reservations</p>
+        </div>
+    </div>
+
+    <div class="booking-feature">
+        <div class="feature-icon">
+            <i class="fas fa-utensils"></i>
+        </div>
+        <div>
+            <h3>Premium Menu</h3>
+            <p>Gourmet Dining Experience</p>
+        </div>
+    </div>
+
+    <div class="booking-feature">
+        <div class="feature-icon">
+            <i class="fas fa-location-dot"></i>
+        </div>
+        <div>
+            <h3>Prime Location</h3>
+            <p>Visit Our Restaurant</p>
+        </div>
+    </div>
+
+</section>
+
+<!-- RESERVATION SECTION -->
+
+<section class="booking-section" id="booking">
+
+    <div class="booking-heading">
+
+        <span class="reservation-eyebrow">
+            YOUR EVENING STARTS HERE
+        </span>
+
+        <h2>
+            Book Your <span class="script-gold">Table</span>
+        </h2>
+
+        <p>
+            Choose your preferred date, time and seating arrangement.
+        </p>
+
+        <div class="heading-decoration">
+            <span></span>
+            <i class="fas fa-fire-flame-curved"></i>
+            <span></span>
+        </div>
+
+    </div>
+
+    <!-- BOOKING STEPS -->
+
+    <div class="booking-steps">
+
+        <div class="booking-step active" data-step="1">
+            <span class="step-number">1</span>
+            <span>Select Details</span>
+        </div>
+
+        <span class="step-line"></span>
+
+        <div class="booking-step" data-step="2">
+            <span class="step-number">2</span>
+            <span>Check Availability</span>
+        </div>
+
+        <span class="step-line"></span>
+
+        <div class="booking-step" data-step="3">
+            <span class="step-number">3</span>
+            <span>Confirm Reservation</span>
+        </div>
+
+    </div>
+
+    <!-- BOOKING DETAILS -->
+
+    <div class="booking-panel">
+
+        <div class="booking-controls">
+
+            <!-- DATE -->
+
+            <div class="booking-field date-field">
+
+                <label for="bookingDate">
+                    <i class="far fa-calendar"></i>
+                    Select Date
+                </label>
+
+                <input
+                    type="date"
+                    id="bookingDate"
+                    required
+                >
+
+            </div>
+
+            <!-- TIME -->
+
+            <div class="booking-field time-field">
+
+                <label>
+                    <i class="far fa-clock"></i>
+                    Select Time
+                </label>
+
+                <div class="time-options">
+
+                    <button class="time-option" data-time="6:00 PM">
+                        6:00 PM
+                    </button>
+
+                    <button class="time-option active" data-time="7:00 PM">
+                        7:00 PM
+                    </button>
+
+                    <button class="time-option" data-time="8:30 PM">
+                        8:30 PM
+                    </button>
+
+                    <button class="time-option" data-time="9:00 PM">
+                        9:00 PM
+                    </button>
+
+                </div>
+
+            </div>
+
+            <!-- GUESTS -->
+
+            <div class="booking-field guest-field">
+
+                <label>
+                    <i class="fas fa-users"></i>
+                    Number of Guests
+                </label>
+
+                <div class="guest-counter">
+
+                    <i class="fas fa-user"></i>
+
+                    <span id="guestCount">2</span>
+
+                    <span class="guest-label">Guests</span>
+
+                    <button type="button" id="decreaseGuests" aria-label="Decrease guests">
+                        <i class="fas fa-minus"></i>
+                    </button>
+
+                    <button type="button" id="increaseGuests" aria-label="Increase guests">
+                        <i class="fas fa-plus"></i>
+                    </button>
+
+                </div>
+
+            </div>
+
+            <!-- DURATION -->
+
+            <div class="booking-field duration-field">
+
+                <label id="durationLabel">
+                    <i class="far fa-hourglass-half"></i>
+                    Duration
+                </label>
+
+                <div class="time-options duration-options" role="radiogroup" aria-labelledby="durationLabel">
+
+                    <button type="button" class="time-option duration-option" role="radio" aria-checked="false" data-duration="30 min">
+                        30 min
+                    </button>
+
+                    <button type="button" class="time-option duration-option active" role="radio" aria-checked="true" data-duration="1 hr">
+                        1 hr
+                    </button>
+
+                    <button type="button" class="time-option duration-option" role="radio" aria-checked="false" data-duration="1.5 hrs">
+                        1.5 hrs
+                    </button>
+
+                    <button type="button" class="time-option duration-option" role="radio" aria-checked="false" data-duration="2 hrs">
+                        2 hrs
+                    </button>
+
+                </div>
+
+            </div>
+
+            <!-- BOOKING SUMMARY -->
+
+            <div class="booking-summary">
+
+                <h3>Booking Summary</h3>
+
+                <div class="summary-line">
+                    <span>Date:</span>
+                    <strong id="summaryDate">Select a date</strong>
+                </div>
+
+                <div class="summary-line">
+                    <span>Time:</span>
+                    <strong id="summaryTime">7:00 PM</strong>
+                </div>
+
+                <div class="summary-line">
+                    <span>Guests:</span>
+                    <strong id="summaryGuests">2 People</strong>
+                </div>
+
+                <div class="summary-line">
+                    <span>Duration:</span>
+                    <strong id="summaryDuration">1 hr</strong>
+                </div>
+
+                <div class="summary-line">
+                    <span>Table:</span>
+                    <strong id="summaryTable">Not selected</strong>
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- AVAILABILITY -->
+
+        <div class="availability-area">
+
+            <div class="availability-heading">
+                <h3>Choose Your Table</h3>
+                <p>Select your preferred seating arrangement.</p>
+            </div>
+
+            <div class="table-options">
+
+                <button class="table-option available"
+                        data-table="Table for 2"
+                        data-capacity="2">
+
+                    <span class="availability-icon">
+                        <i class="fas fa-check"></i>
+                    </span>
+
+                    <span>
+                        <strong>Table for 2</strong>
+                        <small>Available</small>
+                    </span>
+
+                </button>
+
+                <button class="table-option unavailable" disabled>
+
+                    <span class="availability-icon">
+                        <i class="fas fa-xmark"></i>
+                    </span>
+
+                    <span>
+                        <strong>Fully Booked</strong>
+                        <small>Table for 4</small>
+                    </span>
+
+                </button>
+
+                <button class="table-option available"
+                        data-table="Table for 6"
+                        data-capacity="6">
+
+                    <span class="availability-icon">
+                        <i class="fas fa-check"></i>
+                    </span>
+
+                    <span>
+                        <strong>Table for 6</strong>
+                        <small>Available</small>
+                    </span>
+
+                </button>
+
+            </div>
+
+            <p class="availability-note">
+                <i class="fas fa-info-circle"></i>
+                Availability shown here is demo information.
+            </p>
+
+        </div>
+
+    </div>
+
+    <!-- CUSTOMER DETAILS -->
+
+    <div class="customer-booking">
+
+        <form id="reservationForm" class="customer-form">
+
+            <span class="reservation-eyebrow">
+                ALMOST THERE
+            </span>
+
+            <h3>
+                Complete Your <span class="script-gold">Reservation</span>
+            </h3>
+
+            <div class="form-group">
+
+                <label for="customerName">Full Name</label>
+
+                <input
+                    type="text"
+                    id="customerName"
+                    placeholder="Enter your full name"
+                    required
+                    minlength="2"
+                >
+
+            </div>
+
+            <div class="form-group">
+
+                <label for="customerEmail">Email Address</label>
+
+                <input
+                    type="email"
+                    id="customerEmail"
+                    placeholder="Enter your email"
+                    required
+                >
+
+            </div>
+
+            <div class="form-group">
+
+                <label for="customerPhone">Phone Number</label>
+
+                <input
+                    type="tel"
+                    id="customerPhone"
+                    placeholder="+880 1XXX-XXXXXX"
+                    required
+                >
+
+            </div>
+
+            <div class="form-group">
+
+                <label for="specialRequest">
+                    Special Request
+                    <span>(Optional)</span>
+                </label>
+
+                <textarea
+                    id="specialRequest"
+                    rows="2"
+                    placeholder="Any special requests?"
+                ></textarea>
+
+            </div>
+
+            <button type="submit" class="confirm-button">
+                Confirm Reservation
+                <i class="fas fa-arrow-right"></i>
+            </button>
+
+            <p class="form-message" id="formMessage"></p>
+
+        </form>
+
+    </div>
+
+</section>
+
+<!-- SUCCESS POPUP -->
+
+<div class="reservation-popup" id="reservationPopup">
+
+    <div class="popup-content">
+
+        <div class="success-icon">
+            <i class="fas fa-check"></i>
+        </div>
+
+        <h2>Reservation Received!</h2>
+
+        <p>
+            Thank you for choosing The Golden Grill.
+            Your demo reservation has been submitted successfully.
+        </p>
+
+        <div class="popup-details" id="popupDetails"></div>
+
+        <button type="button" id="closePopup" class="gold-button">
+            Continue
+        </button>
+
+    </div>
+
+</div>
+
+</main>
+
+<!-- FOOTER -->
+
+<footer class="footer">
+
+    <div class="footer-grid">
+
+        <div class="footer-brand">
+
+            <a href="/" class="logo" aria-label="The Golden Grill home">
+                <img class="brand-mark" src="/Image/logo.png" alt="">
+                <img class="brand-subtitle" src="/Image/subtitle.png" alt="The Golden Grill">
+            </a>
+
+            <p>Exceptional steaks. Authentic flavors. Unforgettable dining experiences.</p>
+
+            <div class="social-links">
+                <a href="https://www.facebook.com" target="_blank" rel="noopener" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                <a href="https://www.instagram.com" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="https://www.youtube.com" target="_blank" rel="noopener" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+            </div>
+
+        </div>
+
+        <div class="footer-column">
+            <h3>Explore</h3>
+            <a href="/">Home</a>
+            <a href="/menu">Our Menu</a>
+            <a href="/about">About Us</a>
+            <a href="/reservation">Reservation</a>
+            <a href="/contact">Contact</a>
+        </div>
+
+        <div class="footer-column">
+            <h3>Opening Hours</h3>
+            <p>Monday - Thursday</p>
+            <span>12:00 PM - 10:00 PM</span>
+            <p>Friday - Sunday</p>
+            <span>12:00 PM - 11:00 PM</span>
+        </div>
+
+        <div class="footer-column">
+            <h3>Contact Us</h3>
+            <p><i class="fas fa-location-dot"></i> Mirpur 12, Dhaka, Bangladesh</p>
+            <a href="tel:+8801000000000"><i class="fas fa-phone"></i> +880 1000-000000</a>
+            <a href="mailto:hello@thegoldengrill.com"><i class="fas fa-envelope"></i> hello@thegoldengrill.com</a>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>&copy; 2026 The Golden Grill. All Rights Reserved.</p>
+        <span>Good Food. Good Mood.</span>
+    </div>
+
+</footer>
+
+<script src="/Js/script.js"></script>
+<script src="/Js/reservation.js"></script>
+
+</body>
+</html>
